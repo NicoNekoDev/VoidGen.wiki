@@ -1,11 +1,3 @@
-# Tutorial Section
-
-- Step 0 - [Where to put the plugin?](#Where-to-put-the-plugin)
-- Step 1 - [Setup of the bukkit.yml file](#Setup-of-the-bukkityml-file)
-- Step 2 - [Validating json parameters](#Validating-parameters)
-- Step 3 - [Restart](#Restart)
-- [Parameters](#Parameters)
-
 ## Where to put the plugin?
 
 If your server is currently running, Stop it. <br>
@@ -40,7 +32,7 @@ You need to make sure that your parameters are valid. The plugin will try it's b
 Restart your server for all the changes to take effect. If you configured everything correctly, the generator will work in all newly created chunks. <br>
 If you find any bug, have crashed because of the plugin or are still experiencing issues, please report it at my [official Discord server](https://discord.gg/Q7yj32FMFh).
 
-# Parameters
+## Parameters
 
 | Parameter    | Definition                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Values                                                                                                 | Syntax                                                                                                   |
 |--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
