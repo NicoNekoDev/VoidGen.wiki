@@ -2,7 +2,7 @@
 
 If your server is currently running, Stop it. <br>
 Download the [latest plugin release](https://github.com/NicoNekoDev/VoidGen/releases/latest) and drop it in the plugin directory. Afterward start your server back up. The plugin will automatically detect which ChunkGeneration version to use, generate the tiny configuration file and post some infos in your server's console. <br>
-To check if the plugin loaded successfully either run the command `/plugins` ingame or from the console and see if the plugin's name is listed green.
+To check if the plugin loaded successfully either run the command `/plugins` in game or from the console and see if the plugin's name is listed green.
 
 ## Setup of the bukkit.yml file
 
@@ -15,7 +15,7 @@ Open up the `bukkit.yml` file from your server directory and go to the end of th
       worldname_2:
         generator: VoidGen
 
-It is also possible to modify the basic generator with additional [parameters](#Parameters). You can use any amount of parameters you want to set in any order. Note that specifying the default value of a parameter is the same as not specifying it at all. Chaining multiple parameters together can be done with *commas* as can be seen in the examples:
+It is also possible to modify the basic generator with additional [parameters](https://github.com/NicoNekoDev/VoidGen/wiki/Parameters). You can use any amount of parameters you want to set in any order. Note that specifying the default value of a parameter is the same as not specifying it at all. Chaining multiple parameters together can be done with *commas* as can be seen in the examples:
 
     worlds:
       worldname_3:
