@@ -53,7 +53,7 @@ Order of the layers matters!
 
 ## Block data
 
-The block data represents the state of the block.
+The block data represents the state of the block.<br>You can find which block has which data in the [Minecraft Wiki](https://minecraft.wiki/w/Block_states#List_of_block_states).
 
 ### Simple values
 
